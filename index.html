@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Price Scanner - 旅遊比價掃描擴充功能</title>
+    <style>
+        :root {
+            --bg-color: #1a1b2e;
+            --text-primary: #e0e0e0;
+            --accent-blue: #7aa2f7;
+            --accent-btn: #3d59a1;
+            --secondary-bg: #24283b;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--accent-blue);
+        }
+
+        .btn-download {
+            background-color: var(--accent-btn);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-download:hover {
+            background-color: #4e6ebf;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #a9b1d6;
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 50px 0;
+        }
+
+        .feature-card {
+            background-color: var(--secondary-bg);
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #414868;
+        }
+
+        .feature-card h3 {
+            color: var(--accent-blue);
+            margin-top: 0;
+        }
+
+        /* Screenshots */
+        .screenshots {
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        .screenshot-grid {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .screenshot-img {
+            max-width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid #414868;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid #414868;
+            margin-top: 50px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">Travel Price Scanner ✈️</div>
+            <a href="https://github.com/您的GitHub帳號/您的Repo名稱" class="btn-download">View on GitHub</a>
+        </header>
+
+        <section class="hero">
+            <h1>用自己的 Key，查最真實的價格</h1>
+            <p>這是一款保障隱私、無廣告置入的 Chrome 擴充功能。支援 RapidAPI (SkyScrapper & Booking.com)，讓您快速掃描機票與住宿的最低價格。</p>
+            <a href="#" class="btn-download" style="padding: 15px 30px; font-size: 18px;">即將於 Chrome Web Store 上架</a>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h3>🔍 透明比價</h3>
+                <p>直接串接 API 獲取數據，不經過第三方伺服器，確保您看到的是最原始的價格資訊。</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔒 隱私優先</h3>
+                <p>您的 API Key 與搜尋紀錄僅儲存在本地瀏覽器 (Local Storage)，我們絕不上傳任何個資。</p>
+            </div>
+            <div class="feature-card">
+                <h3>⚡ 快速掃描</h3>
+                <p>支援「一鍵掃描」全亞洲熱門景點，或手動挑選特定機場，省去開幾十個分頁的麻煩。</p>
+            </div>
+        </section>
+
+        <section class="screenshots">
+            <h2 style="color: white;">實際介面預覽</h2>
+            <div class="screenshot-grid">
+                <img src="hero-main.png" alt="Main Interface" class="screenshot-img">
+                <img src="screenshot-1.png" alt="Price List" class="screenshot-img">
+                <img src="screenshot-2.png" alt="Settings" class="screenshot-img">
+            </div>
+        </section>
+
+        <footer>
+            <p>Travel Price Scanner is an open-source project created by Jack.Kao.</p>
+            <p>Data provided by SkyScrapper & Booking.com via RapidAPI.</p>
+            <p>© 2026 All rights reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
